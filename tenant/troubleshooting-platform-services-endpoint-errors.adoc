@@ -53,7 +53,7 @@ image:tenant_dashboard_endpoint_error.png["信息板上的端点错误消息"]
 
 您可以使用端点详细信息页面上的 * 最后一个错误 * 消息来帮助确定导致错误的原因。某些错误可能需要编辑端点才能解决问题描述 。例如，如果 StorageGRID 由于没有正确的访问权限或访问密钥已过期而无法访问目标 S3 存储分段，则可能会发生 CloudMirrorbuc2 错误。消息为"端点凭据或目标访问需要更新"、详细信息为"AccessDenied"或"InvvalidAccessKeyId"。
 
-如果您需要编辑端点以解决错误，则选择 * 测试并保存更改 * 会使 StorageGRID 验证更新后的端点，并确认可以使用当前凭据访问它。系统会从每个站点的一个节点验证与端点的连接。
+如果需要编辑端点以解决错误，选择*测试并保存更改*会使 StorageGRID 验证更新后的端点，并确认可以使用当前凭据访问该端点。将从每个站点的一个节点验证到端点的连接。此外，保存 webhook 端点后，StorageGRID 会发送以下测试消息以验证端点是否可访问： `{"testMessage":"StorageGRID Test Message"}`。您可以忽略这些测试消息。
 
 .步骤
 . 选择端点。

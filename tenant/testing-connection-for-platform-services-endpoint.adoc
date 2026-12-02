@@ -37,3 +37,6 @@ StorageGRID 不会验证这些凭据是否具有正确的权限。
 
 
 
+
+
+NOTE: 保存 Webhook 端点后，StorageGRID 会发送以下测试消息以验证端点是否可访问： `{"testMessage":"StorageGRID Test Message"}`。您可以忽略这些测试消息。

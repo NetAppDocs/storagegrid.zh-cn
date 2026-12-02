@@ -56,3 +56,6 @@ NOTE: 客户端专用密钥必须采用 OpenSSL 加密格式或未加密的专�
 
 
 
+
+
+NOTE: 保存 Webhook 端点后，StorageGRID 会发送以下测试消息以验证端点是否可访问： `{"testMessage":"StorageGRID Test Message"}`。您可以忽略这些测试消息。

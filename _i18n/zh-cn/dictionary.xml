@@ -8737,7 +8737,6 @@
   <block id="7cd7a1d78d9d5644bfd2cde135de4190" category="paragraph">根据需要，您可以选择禁用软件更新检查。例如，如果您的系统无法访问 WAN ，则应禁用此检查以避免下载错误。</block>
   <block id="872af72841e06a4c81fd8db1cedad970" category="list-text">清除*检查软件更新*复选框。</block>
   <block id="c8a5df7ca9a1323633d53cbdd141a6a9" category="section-title">添加其他 AutoSupport 目标</block>
-  <block id="38ffa9cd8d23557eb1b5ae63a12bde63" category="paragraph">启用AutoSupport后、运行状况和状态软件包将发送给技术支持。您可以为所有AutoSupport软件包指定一个额外的目标。</block>
   <block id="66675066c97286adca2b43bb199956a5" category="inline-xref">为AutoSupport软件包指定协议</block>
   <block id="10a09231eaed6c17c069c0e201daa44d" category="paragraph">要验证或更改用于发送AutoSupport软件包的协议，请参见中的说明<block ref="94f51e1287d131055c6c2ad86ec09646" category="inline-xref-macro-rx"></block>。</block>
   <block id="5d74cbbe659ad74894c313fb5b1505a2" category="admonition">您不能使用SMTP协议将AutoSupport软件包发送到其他目标。</block>
@@ -17316,7 +17315,6 @@
   <block id="b5b5e9c79aa3fcbe36899ca67e3a3535" category="paragraph">选择 * 测试连接 * 将使 StorageGRID 验证平台服务端点是否存在以及是否可以使用当前凭据访问它。系统会从每个站点的一个节点验证与端点的连接。</block>
   <block id="24a432ad8d7e085a84332f726a615631" category="section-title">解决端点错误</block>
   <block id="fd2c9b9eb5bb9805f59b451727fbe821" category="paragraph">您可以使用端点详细信息页面上的 * 最后一个错误 * 消息来帮助确定导致错误的原因。某些错误可能需要编辑端点才能解决问题描述 。例如，如果 StorageGRID 由于没有正确的访问权限或访问密钥已过期而无法访问目标 S3 存储分段，则可能会发生 CloudMirrorbuc2 错误。消息为"端点凭据或目标访问需要更新"、详细信息为"AccessDenied"或"InvvalidAccessKeyId"。</block>
-  <block id="a7726c1313e56c1dfaede151b96dc7ba" category="paragraph">如果您需要编辑端点以解决错误，则选择 * 测试并保存更改 * 会使 StorageGRID 验证更新后的端点，并确认可以使用当前凭据访问它。系统会从每个站点的一个节点验证与端点的连接。</block>
   <block id="f0cf5556706f0b04333f10689f2a03b0" category="list-text">在端点详细信息页面上，选择 * 配置 * 。</block>
   <block id="79abb6951aa7797f43f9decc47a369cb" category="list-text">根据需要编辑端点配置。</block>
   <block id="b2d014899b71e474abc60f742e307824" category="section-title">权限不足的端点凭据</block>
@@ -23965,4 +23963,6 @@
   <block id="63981efce677212da0fd4eb0b567b15d" category="sidebar">示例 9：暂停版本控制后删除非当前版本并删除标记</block>
   <block id="94e45950fc7164e33eb987ad6f8c2f3d" category="list-text"><block ref="94e45950fc7164e33eb987ad6f8c2f3d" category="inline-link-macro-rx"></block></block>
   <block id="731a2e9615c46dc92a43d17a4ed3ebcd" category="paragraph">启用 AutoSupport 后，运行状况和状态包将发送给技术支持。您可以为所有 AutoSupport 包指定一个额外的目的地。</block>
+  <block id="31112105d0d63eb6fd30a9c1eb9f0e75" category="list-text">保存 Webhook 端点后，StorageGRID 会发送以下测试消息以验证端点是否可访问：<block ref="a63c094244fefdb027de8ec08960f281" prefix=" " category="inline-code"></block>。您可以忽略这些测试消息。</block>
+  <block id="28c2a3ac40f2dc02c87ff64610035872" category="paragraph">如果需要编辑端点以解决错误，选择*测试并保存更改*会使 StorageGRID 验证更新后的端点，并确认可以使用当前凭据访问该端点。将从每个站点的一个节点验证到端点的连接。此外，保存 webhook 端点后，StorageGRID 会发送以下测试消息以验证端点是否可访问：<block ref="a63c094244fefdb027de8ec08960f281" prefix=" " category="inline-code"></block>。您可以忽略这些测试消息。</block>
 </blocks>
