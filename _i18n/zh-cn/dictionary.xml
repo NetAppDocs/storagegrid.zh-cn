@@ -19814,13 +19814,10 @@
   <block id="bca83d9b7fd483d2b31ea2e7214b98ac" category="paragraph">*注意：* us-east-1 的值将匹配在 us-east-1 区域创建的存储桶中的对象以及未指定区域的存储桶中的对象。看<block ref="e5c54d8846d021d334586cf482ada6b8" category="inline-link-macro-rx"></block> 。</block>
   <block id="912d112be77e3a707754192fe7021edf" category="admonition">仅元数据存储节点不能分配存储等级。有关详细信息，请参阅<block ref="8e49185a846f0d976af4a2b64adfc64f" category="inline-link-macro-rx"></block> 。</block>
   <block id="7b8951835e96f38016e92b0aeaf3a23e" category="video-title">ILM 策略概述</block>
-  <block id="0d7e376400a0d8aade9d8bc6c81e1d13" category="paragraph">要激活多个策略，您必须创建策略标签并为每个标签分配一个策略。您最多可以为网格创建 10 个策略标签。</block>
   <block id="04d4ebbc79f7295128f39acdcf1ec105" category="admonition">当使用多个策略标签时，如果租户频繁地将策略标签重新分配给存储桶，则网格性能可能会受到影响。如果您有不受信任的租户，请考虑仅使用默认策略标签。</block>
   <block id="5babe2f47877fbc147c02124fab912d7" category="list-text">选择*配置* &gt; *系统* &gt; *S3 对象锁*。</block>
   <block id="a516294ca97700614be5758a46f7a122" category="inline-link-macro">分支桶</block>
   <block id="9cf70325d498b88ecee626a90942e04e" category="paragraph">如果默认策略不能满足您的存储要求，您可以创建自己的规则和策略。看<block ref="5ac6e584006f202b247f942f347e42b2" category="inline-link-macro-rx"></block>和<block ref="ff256b0651fbb3c40dff0aba7e882bf9" category="inline-link-macro-rx"></block>。</block>
-  <block id="ec6393b9e4f4bb19ee96e0ec5dcadf33" category="inline-link-macro">最多创建 10 个策略标签</block>
-  <block id="82b3ed716136d6256ce8431c870928a9" category="admonition">你可以<block ref="82f4af3fc5906c0e47f3ee25cca87c63" category="inline-link-macro-rx"></block>为您的网格。</block>
   <block id="ee03459b1ca3ccb18efbcd4b518c556b" category="list-text">选择*配置* &gt; *系统* &gt; *擦除编码*。</block>
   <block id="8103bf48f083514a91359afa9bcf3346" category="inline-link-macro">了解如何创建 ILM 策略标签</block>
   <block id="72857363af0a14a03ed2d580d4561894" category="paragraph"><block ref="72857363af0a14a03ed2d580d4561894" category="inline-link-macro-rx"></block></block>
@@ -23965,4 +23962,7 @@
   <block id="731a2e9615c46dc92a43d17a4ed3ebcd" category="paragraph">启用 AutoSupport 后，运行状况和状态包将发送给技术支持。您可以为所有 AutoSupport 包指定一个额外的目的地。</block>
   <block id="31112105d0d63eb6fd30a9c1eb9f0e75" category="list-text">保存 Webhook 端点后，StorageGRID 会发送以下测试消息以验证端点是否可访问：<block ref="a63c094244fefdb027de8ec08960f281" prefix=" " category="inline-code"></block>。您可以忽略这些测试消息。</block>
   <block id="28c2a3ac40f2dc02c87ff64610035872" category="paragraph">如果需要编辑端点以解决错误，选择*测试并保存更改*会使 StorageGRID 验证更新后的端点，并确认可以使用当前凭据访问该端点。将从每个站点的一个节点验证到端点的连接。此外，保存 webhook 端点后，StorageGRID 会发送以下测试消息以验证端点是否可访问：<block ref="a63c094244fefdb027de8ec08960f281" prefix=" " category="inline-code"></block>。您可以忽略这些测试消息。</block>
+  <block id="29e60a1b7761db4110c4d45ca9a40f4e" category="paragraph">要激活多个策略，您必须创建策略标记并为每个标记分配策略。您最多可以为网格创建 40 个策略标签。</block>
+  <block id="27aa139f80114d49bcf030c9f4465676" category="inline-link-macro">最多创建 40 个策略标签</block>
+  <block id="11374f7c5ecc01be1bef9c17e40786c6" category="admonition">您可以 <block ref="c91cd15d465849db5f3c86c7e7d51fb4" category="inline-link-macro-rx"></block> 为您的网格。</block>
 </blocks>

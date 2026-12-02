@@ -63,7 +63,7 @@ ILM策略标记:: 如果要允许租户在每个存储分段的多个数据保�
 
 
 
-NOTE: 你可以link:../ilm/creating-ilm-policy.html#activate-ilm-policy["最多创建 10 个策略标签"]为您的网格。
+NOTE: 您可以 link:../ilm/creating-ilm-policy.html#activate-ilm-policy["最多创建 40 个策略标签"] 为您的网格。
 
 默认ILM策略标记:: 安装StorageGRID时、系统会自动创建默认ILM策略标记。每个网格都必须有一个分配给默认标记的活动策略。默认策略适用于任何未标记的S3存储分段。
 
